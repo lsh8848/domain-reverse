@@ -1,0 +1,13 @@
+# Wrangler / Node
+node_modules/
+.wrangler/
+dist/
+*.log
+
+# 本地环境变量（可能含真实域名或密钥，切勿提交）
+.dev.vars
+.env
+.env.*
+
+# WorkBuddy 工作区数据
+.workbuddy/
